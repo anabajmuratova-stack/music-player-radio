@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Маруся ФМ",
+    "url": "http://msk1.radio-holding.ru:9000/stream_site_marus_hls",
+    "genre": "Pop",
+    "country": "Russia"
+  },
+  {
+    "name": "Ретро FM",
+    "url": "http://emgregion.hostingradio.ru:8064/moscow.retrofm.mp3",
+    "genre": "Retro",
+    "country": "Russia"
+  },
+  {
+    "name": "Вести ФМ",
+    "url": "http://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_128kbps",
+    "genre": "News",
+    "country": "Russia"
+  },
+  {
+    "name": "Дорожное радио",
+    "url": "http://emgregion.hostingradio.ru:8064/moscow.dorognoe.mp3",
+    "genre": "Pop",
+    "country": "Russia"
+  },
+  {
+    "name": "Русское Радио",
+    "url": "http://23.105.238.4/rusradio128.mp3",
+    "genre": "Pop",
+    "country": "Russia"
+  },
+  {
+    "name": "Новое Радио",
+    "url": "http://hls.newradio.ru/novoeradio-msk/playlist.m3u8",
+    "genre": "Pop",
+    "country": "Russia"
+  },
+  {
+    "name": "Европа Плюс",
+    "url": "http://emgregion.hostingradio.ru:8064/moscow.europaplus.mp3",
+    "genre": "Pop",
+    "country": "Russia"
+  },
+  {
+    "name": "Радио Рекорд",
+    "url": "http://icecast-record.cdnvideo.ru/record",
+    "genre": "Dance",
+    "country": "Russia"
+  },
+  {
+    "name": "Радио Монте-Карло",
+    "url": "http://streamer.craftradio.ru:8000/stream_004_95c15d",
+    "genre": "Pop",
+    "country": "Russia"
+  },
+  {
+    "name": "Радио Маяк",
+    "url": "http://185.40.31.28:8000/station_115",
+    "genre": "News",
+    "country": "Russia"
+  }
+]
